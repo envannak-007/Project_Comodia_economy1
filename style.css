@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Battambang:wght@300;400;700&family=Poppins:wght@300;400;600&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", "Battambang", sans-serif;
+        }
+        html {
+            font-size: clamp(14px, 1.1vw, 18px);
+        }
+
+        body {
+            padding-top: 80px;
+        }
+
+        /*=========================== for header================================= */
+        .navbar_item {
+            transition: 0.3s;
+        }
+
+        .navbar_item:hover {
+            text-decoration: underline;
+        }
+
+        /* Logo responsive */
+        .logo {
+            width: clamp(120px, 10vw, 150px);
+            height: auto;
+        }
+
+        /* Navbar text responsive */
+        .navbar-nav .nav-link {
+            font-size: clamp(14px, 1vw, 18px);
+        }
+
+        /* for PC */
+        @media (min-width:768px) {
+            .navbar-group {
+                border-radius: 20px;
+                transition: 0.3s;
+                margin-left: 10px;
+            }
+
+            .navbar-group:hover {
+                border: 1px solid #ccc;
+                transform: scale(1.03);
+            }
+        }
+        /* Login button */
+        .navbar-login {
+            background: blue;
+            border-radius: 10px;
+            font-size: clamp(14px, 1vw, 18px);
+        }
+        .navbar-login a {
+            color: white !important;
+        }
+        /* for mobile  */
+        @media (max-width:767px) {
+            .navbar-nav {
+                text-align: center;
+            }
+            .navbar-group {
+                margin: 5px 0;
+            }
+            .navbar-login {
+                width: 100%;
+            }
+        }
+        .contact {
+            width: 100%;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+        .contact_item {
+            transition: 0.3s;
+        }
+        .contact_item:hover {
+            background: black;
+            color: white;
+            transform: scale(1.05);
+        }
+ /*=========================== for Hot New ================================= */
+ @media (min-width:1025px) {
+    .imgSlide{
+        height: 70vh;
+    }
+ }
+ .textSlise{
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.9);
+ }
+ .textSlide1{
+    top: 45%;
+    bottom: auto;
+    transform: translateY(-50%);
+ }
+ .fs{
+    font-size: 5rem;
+    text-shadow: 4px 4px 7px rgba(0, 0, 0, 0.9);
+ }
+ /*=========================== for all card ================================= */
+ #titleHead{
+    font-weight: bold;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    word-break: break-all;
+    line-height: 2.5;
+}
+#text{
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    word-break: break-all;
+    
+}

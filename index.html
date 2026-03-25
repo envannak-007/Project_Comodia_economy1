@@ -4,110 +4,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Responsive Navbar</title>
-
+    <title>Combodia Economy</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Battambang:wght@300;400;700&family=Poppins:wght@300;400;600&display=swap');
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: "Poppins", "Battambang", sans-serif;
-        }
-        html {
-            font-size: clamp(14px, 1.1vw, 18px);
-        }
-
-        body {
-            padding-top: 80px;
-        }
-
-        /* header */
-        .navbar_item {
-            transition: 0.3s;
-        }
-
-        .navbar_item:hover {
-            text-decoration: underline;
-        }
-
-        /* Logo responsive */
-        .logo {
-            width: clamp(120px, 10vw, 150px);
-            height: auto;
-        }
-
-        /* Navbar text responsive */
-        .navbar-nav .nav-link {
-            font-size: clamp(14px, 1vw, 18px);
-        }
-
-        /* for PC */
-        @media (min-width:768px) {
-            .navbar-group {
-                border-radius: 20px;
-                transition: 0.3s;
-                margin-left: 10px;
-            }
-
-            .navbar-group:hover {
-                border: 1px solid #ccc;
-                transform: scale(1.03);
-            }
-        }
-
-        /* Login button */
-        .navbar-login {
-            background: blue;
-            border-radius: 10px;
-            font-size: clamp(14px, 1vw, 18px);
-        }
-
-        .navbar-login a {
-            color: white !important;
-        }
-
-        /* for mobile  */
-        @media (max-width:767px) {
-            .navbar-nav {
-                text-align: center;
-            }
-
-            .navbar-group {
-                margin: 5px 0;
-            }
-
-            .navbar-login {
-                width: 100%;
-            }
-        }
-
-        .contact {
-            width: 100%;
-            border-radius: 5px;
-            overflow: hidden;
-        }
-
-        .contact_item {
-            transition: 0.3s;
-        }
-
-        .contact_item:hover {
-            background: black;
-            color: white;
-            transform: scale(1.05);
-        }
-    </style>
 </head>
-<body>
 
+<body>
+    <!-- ============ Header =============== -->
     <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
         <div class="container">
-            <a class="navbar-brand" href="header.html">
+            <a class="navbar-brand" href="index.html">
                 <img class="logo" src="image/logoForCombodiaEconomy.png" alt="">
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
@@ -115,20 +25,17 @@
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
-                <li class="nav-item navbar-group">
-                        <a class="nav-link navbar_item" href="#">ទំព័រដើម</a>
+                    <li class="nav-item navbar-group">
+                        <a class="nav-link navbar_item" href="latestNews.html">ព័ត៍មានថ្មីៗ</a>
                     </li>
                     <li class="nav-item navbar-group">
-                        <a class="nav-link navbar_item" href="#">ព័ត៍មានថ្មីៗ</a>
+                        <a class="nav-link navbar_item" href="business.html">អាជីវកម្ម</a>
                     </li>
                     <li class="nav-item navbar-group">
-                        <a class="nav-link navbar_item" href="#">អាជីវកម្ម</a>
+                        <a class="nav-link navbar_item" href="it.html">បច្ចេកវិទ្យា</a>
                     </li>
                     <li class="nav-item navbar-group">
-                        <a class="nav-link navbar_item" href="#">បច្ចេកវិទ្យា</a>
-                    </li>
-                    <li class="nav-item navbar-group">
-                        <a class="nav-link navbar_item" href="#">កីឡា</a>
+                        <a class="nav-link navbar_item" href="sport.html">កីឡា</a>
                     </li>
                     <li class="nav-item dropdown navbar-group">
                         <a class="nav-link dropdown-toggle navbar_item" href="#" data-bs-toggle="dropdown">
@@ -150,7 +57,128 @@
             </div>
         </div>
     </nav>
+    <!-- ============ Hot New =============== -->
+    <div class="container">
+        <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item  active">
+                    <img src="https://business-cambodia.com/cms/assets/1a259699-bf0d-4db5-97cf-b095d41c721d?format=webp"
+                        class="imgSlide d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block text-start">
+                        <h5 class="fs-1 textSlise">តម្លៃប្រេងសំាងថ្មី! នេះជាតម្លៃប្រេងសាំង
+                            ក្រសួងពាណិជ្ជកម្មប្រកាសកំណត់ឲ្យលក់ចាប់ពីថ្ងៃទី១៤-១៦ខែមីនានេះ</h5>
+                        <p class="fs-4 textSlise">មុននេះបន្តិច យោងតាមសេចក្តីប្រកាសរបស់ក្រសួងពាណិជ្ជកម្ម បានប្រកាសថា
+                            ថ្លៃលក់រាយប្រេងឥន្ធនៈចាប់ពីថ្ងៃទី១៤-១៦ខែមីនា ឆ្នាំ២០២៦ គឺត្រូវលក់ ៥ ២០០ ក្នុង១
+                            លីត្រសម្រាប់ប្រេងសាំងធម្មតា Gasoline 92 និងតម្លៃ ៦៤០០រៀលក្នុង ១ លីត្រសម្រាប់ប្រេងម៉ាស៊ូត
+                            Gasoil 10ppm ។</p>
+                    </div>
+                </div>
+                <div class="carousel-item ">
+                    <img src="https://business-cambodia.com/cms/assets/36c47f3b-5775-46a9-9565-0dcbc16c3a28?format=webp"
+                        class="imgSlide d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block text-start">
+                        <h5 class="fs-1 textSlise">តាមដានផង! ហាងឆេងមាសធ្លាក់ថ្លៃជាង៣០០លេខ
+                            ស្របពេលសង្រ្គាមនៅតំបន់មជ្ឈិមបូព៌ានៅតែក្ដៅ</h5>
+                        <p class="fs-4 textSlise">ថ្វីត្បិតតែបញ្ហាសង្រ្គាមនៅតំបន់មជ្ឈិមបូព៌ានៅតែក្ដៅពិតមែន
+                            មិនអាចរុញតម្លៃមាសឲ្យហក់ឡើងបានទេ ផ្ទុយទៅវិញពេលនេះមាសបែរជាធ្លាក់ចុះខ្លាំង។
+                            ជាក់ស្ដែងនៅយប់នេះមាសធ្លាក់ថ្លៃខ្លាំង ដោយធ្លាក់ចំនួន៣១៤ដុល្លារមកត្រឹម៤៦៣៩ដុល្លារក្នុងមួយអោន(
+                            ស្មើនឹង៥៥៨៩ដុល្លារក្នុងមួយតម្លឹងឬ៥៥៨ដុល្លារក្នុងមួយជី)។ </p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://business-cambodia.com/cms/assets/97fa83f8-d7a3-44d3-88b1-7e6cd664a407?format=webp"
+                        class="imgSlide d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block text-start">
+                        <h5 class="fs-1 textSlise">ត្រៀមខ្លួនឱ្យហើយ! រឿងធំៗ ៤ នឹងកើតឡើងក្នុងពេលអនាគត ខណៈដែល Elon Musk
+                            ថារបស់ទាំងលែងមានតម្លៃសម្រាប់មនុស្ស</h5>
+                        <p class="fs-4 textSlise">ដោយសារការវិវត្តន៍របស់ AI កាន់តែអស្ចារ្យ មហាសេដ្ឋីលោក Elon Musk
+                            ធ្លាប់បានព្យាការណ៍ថានៅពេលអនាគតនឹងមានរឿងធំៗ ៤
+                            កើតឡើងហើយរបស់សំខាន់មួយចំនួននឹងលែងមានតម្លៃទៀតសម្រាប់មនុស្ស។</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </div>
+    <!-- ============ all card =============== -->
+    <div class="container mt-3">
+        <div class="row" id="cardContainer">
+            <!-- all card -->
+        </div>
+    </div>
+    <!-- footer-->
+    <footer class="bg-danger">
+        <div class="container p-5">
+            <div class="row">
+                <div class="col-12 col-md-6 col-lg-4 d-flex   flex-column">
+                    <h2 class="text-light">> តាមដានពួកយើង</h2>
+                    <a href="#" class="text-decoration-none text-light mb-2 fs-5 "><i class="fa-brands fa-youtube fs-4"></i>
+                        YouTube</a>
+                    <a href="#" class="text-decoration-none text-light  mb-2  fs-5"><i class="fa-brands fa-facebook fs-4"></i>
+                        Facebook</a>
+                    <a href="#" class="text-decoration-none text-light  mb-2 fs-5"><i class="fa-brands fa-tiktok fs-4"></i>
+                        Tik ToK</a>
+                    <a href="#" class="text-decoration-none text-light  mb-2 fs-5"><i
+                            class="fa-brands fa-telegram fs-4"></i></i> Cannal Telegram</a>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 d-flex  flex-column">
+                    <h2 class="text-light">> អត្ថបទផ្សេងៗ</h2>
+                    <a href="#" class="fs-5 text-light text-decoration-none">ព័ត៍មានថ្មីៗ</a>
+                    <a href="" class="fs-5 text-light text-decoration-none">អាជីវកម្ម</a>
+                    <a href="" class="fs-5 text-light text-decoration-none">ទីផ្សា ជាតិ និង អន្តរជាតិ</a>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4  d-flex  flex-column">
+                    <h2 class="text-light">> ទំនាក់ទំនងមកពួកយើង</h2>
+                    <a href="#" class="text-decoration-none text-light  mb-2 fs-5"><i class="fa-brands fa-facebook fs-4"></i>
+                        Facebook</a>
+                    <a href="#" class="text-decoration-none text-light  mb-2 fs-5"><i
+                            class="fa-brands fa-telegram fs-4"></i></i> Telegram</a>
+                    <a href="#" class="text-decoration-none text-light  mb-2 fs-5"><i class="fa-solid fa-phone fs-4"></i>
+                        លេខទូរសព្វ : 087 33 40 67</a>
+                    <a href="#" class="fs-5 text-light text-decoration-none">Building 422 St. 271, Phum 1, Stung Mean
+                        Chey Khan MeanChey, Phome Penh.</a>
+                </div>
+                <div class="col-12 d-flex  flex-column justify-content-center align-items-center">
+                    <img style="height: 100px;" src="image/logoForCombodiaEconomy.png" alt="">
+                </div>
+                <div class="d-flex justify-content-center align-items-center gap-3 mb-2">
+                    <hr class="w-25 text-light ">
+                    <h3 class="m-0 text-light">Develop By</h3>
+                    <hr class="w-25 text-light">
+                </div>
+                <div class="col-12 col-md-6 d-flex flex-column align-items-center">
+                    <img class="mb-3" style="height: 180px; border-radius: 50%;" src="image/vannak.png" alt="">
+                    <h2 class="text-light">En Vannak</h2>
+                </div>
+                <div class="col-12 col-md-6 d-flex flex-column align-items-center">
+                    <img class="mb-3" style="height: 180px; border-radius: 50%;" src="image/seyha.png" alt="">
+                    <h2 class="text-light">Sem Seyha</h2>
+                </div>
+            </div>
+        </div>
 
+    </footer>
+
+    <script src="main.js">
+
+    </script>
 </body>
 
 </html>
